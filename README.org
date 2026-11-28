@@ -1,8 +1,11 @@
 #+title: vagrant-archlinux-sample
 #+author: conao3
 
-[[https://github.com/conao3/vagrant-archlinux-sample/blob/master/LICENSE][https://img.shields.io/github/license/conao3/vagrant-archlinux-sample.svg?style=flat-square]]
-[[https://github.com/conao3/vagrant-archlinux-sample/releases][https://img.shields.io/github/tag/conao3/vagrant-archlinux-sample.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="vagrant-archlinux-sample: Build and run Arch Linux virtual machines with Vagrant" width="880"></p>
+#+html: <p align="center"><strong>Build and run Arch Linux virtual machines with Vagrant</strong></p>
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/vagrant-archlinux-sample" alt="License"></a> <a href="https://github.com/conao3/vagrant-archlinux-sample/stargazers"><img src="https://img.shields.io/github/stars/conao3/vagrant-archlinux-sample?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#prerequisites">Prerequisites</a> | <a href="#getting-started">Getting Started</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
+#+html: <h1>vagrant-archlinux-sample</h1>
 
 * Overview
 
